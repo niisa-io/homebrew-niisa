@@ -3,7 +3,6 @@ class Niisa < Formula
   desc "In-memory planning engine for AI agents, served over MCP"
   homepage "https://github.com/niisa-io/niisa"
   license "AGPL-3.0-only"
-  version "0.1.0"
 
   on_macos do
     on_arm do
